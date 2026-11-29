@@ -14,39 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:EL LLANTO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261029T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261029T195200
-DTSTAMP:20261112T234331Z
-UID:bcc2e9513fa9b2cfc582@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 6.0/10 | 107 min\nhttps://www.imdb.com/title/tt26750774/
- \nSinopsis: Algo acecha a Andrea\, pero nadie sabe lo que es. Hace veinte 
- años\, la misma presencia aterrorizaba a Marie.…\n\nVenue: Cine York\n\
- nMore info: https://lumiton.ar/evento/el-llanto/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/el-llanto/
-X-LUMITON-HASH:d88a5bbedab3f0c484440d66575a0ef022dd0ea3
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:¿QUÉ CLASE DE JOVEN LE ABRE LA PUERTA A UN VAMPIRO?
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261029T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261029T223500
-DTSTAMP:20261104T111653Z
-UID:94664297f4e794c23bfc@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: Boom Boom Kid y Martiniano Zurita hallan un Super 8 
- perdido\, Drácula en Campana. Vuelven a su ciudad para…\n\nVenue: Cine 
- York\n\nMore info: https://lumiton.ar/evento/que-clase-de-joven-le-abre-la
- -puerta-a-un-vampiro/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/que-clase-de-joven-le-abre-la-puerta-a-un-va
- mpiro/
-X-LUMITON-HASH:3fc6bd7a4531565efd62dc348faeefce234698e1
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:MUERE\, MONSTRUO\, MUERE
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261030T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261030T195400
