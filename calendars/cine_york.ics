@@ -14,39 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:MUERE\, MONSTRUO\, MUERE
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261030T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261030T195400
-DTSTAMP:20261112T234331Z
-UID:f0b0f85ae4f125fa8cc5@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 5.5/10 | 109 min\nhttps://www.imdb.com/title/tt8311792/\
- nSinopsis: Al pie de los Andes nevados\, Cruz\, oficial de la policía rur
- al\, investiga el hallazgo del cuerpo de una…\n\nVenue: Cine York\n\nMor
- e info: https://lumiton.ar/evento/muere-monstruo-muere/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/muere-monstruo-muere/
-X-LUMITON-HASH:f39dc02191b466db72dcdfc266d46ede4ea33ee9
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NOSFERATU MUSICALIZADA POR EL JUEGO INFINITO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261030T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261030T223500
-DTSTAMP:20261104T111653Z
-UID:55dfef90610af71ea6a4@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: Este clásico del cine mudo narra la historia de Tho
- mas Hutter\, un joven que viaja a los Cárpatos para…\n\nVenue: Cine Yor
- k\n\nMore info: https://lumiton.ar/evento/nosferatu-musicalizada-por-el-ju
- ego-infinito/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/nosferatu-musicalizada-por-el-juego-infinito
- /
-X-LUMITON-HASH:0754a7d3545dc5aef32270f0a137aa9454a55fa6
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:EL EXORCISTA EN 35 MM
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261031T210000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261031T230500

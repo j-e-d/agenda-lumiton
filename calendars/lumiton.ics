@@ -14,22 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:UNA VELADA CON NARCISO IBÁÑEZ MENTA
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261030T190000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261030T210500
-DTSTAMP:20261104T111653Z
-UID:bfcb0fb8ded9321a8f5b@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Narciso Ibáñez Menta\, el referente indiscutido del suspenso
-  y el cine de género en la Argentina\, vuelve al lugar que…\n\nVenue: L
- umiton\n\nMore info: https://lumiton.ar/evento/una-velada-con-narciso-iban
- ez-menta/
-LOCATION:Lumiton
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/una-velada-con-narciso-ibanez-menta/
-X-LUMITON-HASH:3c826b35b9b9ac545f154924bdd6e07f22ca2e26
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:LA VIDA ES UN TANGO
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261104T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261104T193200
