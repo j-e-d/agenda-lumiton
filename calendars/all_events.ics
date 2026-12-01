@@ -14,22 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:EL EXORCISTA EN 35 MM
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261031T210000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261031T230500
-DTSTAMP:20261104T111653Z
-UID:1c2683da21ce6cf4b07e@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: Una niña de doce años inesperadamente\, presenta l
- os síntomas de haber sido poseída por el demonio. Ante este hecho\,…\n
- \nVenue: Cine York\n\nMore info: https://lumiton.ar/evento/el-exorcista-en
- -35-mm/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/el-exorcista-en-35-mm/
-X-LUMITON-HASH:4c96237f62ac235b5ab03f437fd36589efc5fcc1
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:LOS LOCOS ADAMS
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261101T163000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261101T183500
@@ -286,38 +270,6 @@ LOCATION:Cine York
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/las-alas-del-deseo/
 X-LUMITON-HASH:b16451b9d485b6a828b9ccd318ee3e0f27b0eced
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HOTEL TRANSYLVANIA
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261031T173000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261031T190600
-DTSTAMP:20261112T234331Z
-UID:1a151a37f5595ca7e5a1@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.1/10 | 91 min\nhttps://www.imdb.com/title/tt0837562/\n
- Sinopsis: Drácula\, que dirige un complejo turístico de alto nivel aleja
- do del mundo humano\, se pone en modo sobreprotector cuando…\n\nVenue: C
- ine York\n\nMore info: https://lumiton.ar/evento/hotel-transylvania/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/hotel-transylvania/
-X-LUMITON-HASH:5c718e84ea395e4b8ad053779625e9581bf68dcc
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:COCO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261031T200000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261031T215000
-DTSTAMP:20261112T234331Z
-UID:77f4d63c71c3ee784ea4@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 8.4/10 | 105 min\nhttps://www.imdb.com/title/tt2380307/\
- nSinopsis: Miguel es un joven con el sueño de ser un gran músico a pesar
-  de la prohibición de su…\n\nVenue: Torre Ader\n\nMore info: https://lu
- miton.ar/evento/coco-2/
-LOCATION:Torre Ader
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/coco-2/
-X-LUMITON-HASH:46222188127ec6d5646de4974590658ae6991f89
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:LA VIDA ES UN TANGO
@@ -1718,5 +1670,20 @@ LOCATION:Centro Cultural Munro
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/godzilla-minus-zero/
 X-LUMITON-HASH:32ab584c8ea0e741ef1c8e768b6c694b61720c33
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LA SOMBRA
+DTSTART;TZID=America/Argentina/Buenos_Aires:20261220T200000
+DTEND;TZID=America/Argentina/Buenos_Aires:20261220T220500
+DTSTAMP:20261201T120714Z
+UID:8176fccd981231e2bbb5@lumiton.ar
+SEQUENCE:0
+DESCRIPTION:SinopsisMientras la casa de la infancia del director es demoli
+ da\, la memoria\, escondida en los rincones\, emerge en fragmentos de…\n
+ \nVenue: Cine York\n\nMore info: https://lumiton.ar/evento/la-sombra/
+LOCATION:Cine York
+STATUS:CONFIRMED
+URL:https://lumiton.ar/evento/la-sombra/
+X-LUMITON-HASH:8ecb1607a5fba6192f37ad49a67a8c4874037922
 END:VEVENT
 END:VCALENDAR
