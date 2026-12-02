@@ -15,38 +15,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:LOS LOCOS ADAMS
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261101T163000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261101T183500
-DTSTAMP:20261104T111653Z
-UID:95ae4019d9d55510ddb9@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: Morticia y Gómez\, sus hijos Miércoles y Pugsley\,
-  mano y otros viven felices en una terrorífica mansión de Nueva…\n\nVe
- nue: Centro Cultural Munro\n\nMore info: https://lumiton.ar/evento/los-loc
- os-adams/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/los-locos-adams/
-X-LUMITON-HASH:6e51bbb7093c8598995a4bee0633fb6c831eba51
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ÉRASE UNA VEZ EN HOLYWOOD
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261101T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261101T203500
-DTSTAMP:20261104T111653Z
-UID:fea89737fee8776ce56b@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: Un actor de televisión olvidado y su doble de acci
- ón se esfuerzan por alcanzar la fama y el éxito…\n\nVenue: Centro Cult
- ural Munro\n\nMore info: https://lumiton.ar/evento/erase-una-vez-en-holywo
- od/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/erase-una-vez-en-holywood/
-X-LUMITON-HASH:7ca800ec6873cf376758f9ac594f9d1045a92247
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:BAJO TUS PIES
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261105T183000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261105T200900

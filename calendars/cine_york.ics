@@ -14,39 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:NO MATAR
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261101T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261101T200500
-DTSTAMP:20261104T111653Z
-UID:d2afe6a97baeeef4ce51@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: Un ejercicio de memoria crítica sobre la violencia 
- revolucionaria en Argentina en la década de 1970. Incluye testimonios de
- …\n\nVenue: Cine York\n\nMore info: https://lumiton.ar/evento/no-matar-2
- /
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/no-matar-2/
-X-LUMITON-HASH:06e476c94cb5b622d571fcfc71a161730c53f5df
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VICENTE LÓPEZ EN PANTALLA: PROGRAMA DE CORTOS
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261101T170000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261101T190500
-DTSTAMP:20261104T111653Z
-UID:5c8617cbbeec1276c749@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Se proyectarán los cortometrajes:• Mal trago (Dir. Santino 
- Taratuto) | Argentina / 2024 / 18 min / +13Ella tiene diez…\n\nVenue: Ci
- ne York\n\nMore info: https://lumiton.ar/evento/vicente-lopez-en-pantalla-
- programa-de-cortos-2/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/vicente-lopez-en-pantalla-programa-de-cortos
- -2/
-X-LUMITON-HASH:c61f73a1e52731c163662647581b654ce3e5db69
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:EL MIEDO DEL ARQUERO AL TIRO PENAL
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261105T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261105T200500
@@ -998,16 +965,16 @@ BEGIN:VEVENT
 SUMMARY:LEONES
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261216T203000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261216T223500
-DTSTAMP:20261126T052428Z
+DTSTAMP:20261202T182717Z
 UID:8bcc45f94d122a90148a@lumiton.ar
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Este film se proyectará luego del corto Juego vivo (Dir. Jazm
- ín López)SinopsisUn grupo de cinco amigos deambulan por un bosque\,…\n
- \nVenue: Cine York\n\nMore info: https://lumiton.ar/evento/leones/
+ ín López)SinopsisEn medio del bosque\, un grupo de cinco amigos…\n\nVe
+ nue: Cine York\n\nMore info: https://lumiton.ar/evento/leones/
 LOCATION:Cine York
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/leones/
-X-LUMITON-HASH:bebe0e4ba6ef55d6b3fd3a74ce8b1af9647afce7
+X-LUMITON-HASH:3bc5f70e38c66be6599f6f984ba2215b5f593951
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:EN EL ANDÉN
