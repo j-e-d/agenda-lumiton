@@ -207,22 +207,6 @@ URL:https://lumiton.ar/evento/las-alas-del-deseo/
 X-LUMITON-HASH:b16451b9d485b6a828b9ccd318ee3e0f27b0eced
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:LA VIDA ES UN TANGO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261104T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261104T193200
-DTSTAMP:20261112T234331Z
-UID:65db8460e2e23876b663@lumiton.ar
-SEQUENCE:4
-DESCRIPTION:IMDb: 7.3/10 | 87 min\nhttps://www.imdb.com/title/tt0032099/\n
- Una joven y un muchacho\, hijos de artistas que buscan triunfar con el tan
- go viven un romance\, con sus rupturas…\n\nVenue: Lumiton\n\nMore info: 
- https://lumiton.ar/evento/la-vida-es-un-tango-3/
-LOCATION:Lumiton
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/la-vida-es-un-tango-3/
-X-LUMITON-HASH:0eb63e226473efdb4efdc0795df9fa556c71ae6a
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:CARNAVAL DE ANTAÑO
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261121T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261121T193100
