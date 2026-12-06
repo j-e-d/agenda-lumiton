@@ -14,38 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:EL MIEDO DEL ARQUERO AL TIRO PENAL
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261105T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261105T200500
-DTSTAMP:20261104T111653Z
-UID:2b73f127b057b6c57348@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: Tras ser expulsado durante un partido\, un arquero c
- omienza a vagar sin rumbo. En su recorrido conoce a una…\n\nVenue: Cine 
- York\n\nMore info: https://lumiton.ar/evento/el-miedo-del-arquero-al-tiro-
- penal/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/el-miedo-del-arquero-al-tiro-penal/
-X-LUMITON-HASH:d007fbf9cf29c3c73d9bff4fdf37db7309e285f6
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ALICIA EN LAS CIUDADES
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261105T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261105T222800
-DTSTAMP:20261112T234331Z
-UID:bd8182768c8cfa9c2086@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.8/10 | 113 min\nhttps://www.imdb.com/title/tt0069687/\
- nSinopsis: Un periodista alemán queda inesperadamente a cargo de Alice\, 
- una niña de nueve años\, y juntos emprenden un viaje…\n\nVenue: Cine Y
- ork\n\nMore info: https://lumiton.ar/evento/alicia-en-las-ciudades/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/alicia-en-las-ciudades/
-X-LUMITON-HASH:ff3e5a3bf952cf5f63e5394f3c3d10fd93c69581
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:EL ESTADO DE LAS COSAS
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261106T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261106T200600

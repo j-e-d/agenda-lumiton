@@ -14,38 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:EL MIEDO DEL ARQUERO AL TIRO PENAL
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261105T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261105T200500
-DTSTAMP:20261104T111653Z
-UID:2b73f127b057b6c57348@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: Tras ser expulsado durante un partido\, un arquero c
- omienza a vagar sin rumbo. En su recorrido conoce a una…\n\nVenue: Cine 
- York\n\nMore info: https://lumiton.ar/evento/el-miedo-del-arquero-al-tiro-
- penal/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/el-miedo-del-arquero-al-tiro-penal/
-X-LUMITON-HASH:d007fbf9cf29c3c73d9bff4fdf37db7309e285f6
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ALICIA EN LAS CIUDADES
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261105T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261105T222800
-DTSTAMP:20261112T234331Z
-UID:bd8182768c8cfa9c2086@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.8/10 | 113 min\nhttps://www.imdb.com/title/tt0069687/\
- nSinopsis: Un periodista alemán queda inesperadamente a cargo de Alice\, 
- una niña de nueve años\, y juntos emprenden un viaje…\n\nVenue: Cine Y
- ork\n\nMore info: https://lumiton.ar/evento/alicia-en-las-ciudades/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/alicia-en-las-ciudades/
-X-LUMITON-HASH:ff3e5a3bf952cf5f63e5394f3c3d10fd93c69581
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:EL ESTADO DE LAS COSAS
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261106T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261106T200600
@@ -221,22 +189,6 @@ LOCATION:Lumiton
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/carnaval-de-antano-2/
 X-LUMITON-HASH:c3b35937bbc761073362f298abfed36bdb6361f7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BAJO TUS PIES
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261105T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261105T200900
-DTSTAMP:20261112T234331Z
-UID:4806bf1685f1a5bbce17@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 4.1/10 | 94 min\nhttps://www.imdb.com/title/tt6215522/\n
- Sinopsis: Una madre y sus hijos se mudan a un lujoso edificio con renta so
- spechosamente baja. Luego de ser aceptados\,…\n\nVenue: Centro Cultural 
- Munro\n\nMore info: https://lumiton.ar/evento/bajo-tus-pies/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/bajo-tus-pies/
-X-LUMITON-HASH:dc921345a61d2d759329923e746567760ff639ec
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ESE MANTO DE MISERICORDIA
