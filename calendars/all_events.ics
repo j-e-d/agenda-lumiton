@@ -14,39 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:EL ESTADO DE LAS COSAS
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261106T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261106T200600
-DTSTAMP:20261112T234331Z
-UID:be89bd956964ccee916f@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 6.9/10 | 121 min\nhttps://www.imdb.com/title/tt0084725/\
- nSinopsis: Una película profundamente personal sobre la realización cine
- matográfica en Europa y Estados Unidos. Un equipo de filmación queda var
- ado…\n\nVenue: Cine York\n\nMore info: https://lumiton.ar/evento/el-esta
- do-de-las-cosas/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/el-estado-de-las-cosas/
-X-LUMITON-HASH:b582001892f0cba9ebc1390dacf53ed2c50cccb5
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BUENA VISTA SOCIAL CLUB
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261106T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261106T222000
-DTSTAMP:20261112T234331Z
-UID:8cc5f631ea9de523c8df@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.6/10 | 105 min\nhttps://www.imdb.com/title/tt0186508/\
- nSinopsis: Con un pequeño equipo\, Wim Wenders acompañó a su amigo Ry C
- ooder a La Habana para grabar el material…\n\nVenue: Cine York\n\nMore i
- nfo: https://lumiton.ar/evento/buena-vista-social-club/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/buena-vista-social-club/
-X-LUMITON-HASH:6d4fcd234322dc8285f56291316d15697b6759d2
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:EL AMIGO AMERICANO
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261107T203000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261107T223500
