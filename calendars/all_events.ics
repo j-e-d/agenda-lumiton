@@ -14,22 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:EL AMIGO AMERICANO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261107T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261107T223500
-DTSTAMP:20261104T113740Z
-UID:a59655cc0284179b3c46@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:Sinopsis: Jonathan Zimmermann\, un fabricante de marcos gravem
- ente enfermo\, es manipulado por el misterioso Tom Ripley para cometer un 
- asesinato…\n\nVenue: Cine York\n\nMore info: https://lumiton.ar/evento/e
- l-amigo-americano/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/el-amigo-americano/
-X-LUMITON-HASH:5a9cdaa2a594442b216e1427aee20f86dcc4d38e
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:EN EL CURSO DEL TIEMPO
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261108T203000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261108T233000
@@ -156,38 +140,6 @@ LOCATION:Lumiton
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/carnaval-de-antano-2/
 X-LUMITON-HASH:c3b35937bbc761073362f298abfed36bdb6361f7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ESE MANTO DE MISERICORDIA
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261107T170000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261107T190500
-DTSTAMP:20261104T111653Z
-UID:6b04f206e71374791249@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: Desde su llegada a nuestro país en el año 1630\, N
- uestra Señora de Luján es venerada por millones de…\n\nVenue: Cine Yor
- k\n\nMore info: https://lumiton.ar/evento/ese-manto-de-misericordia/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/ese-manto-de-misericordia/
-X-LUMITON-HASH:b07e803ff398f93d637e71f3ceb4cb7aa1972bb8
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261107T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261107T193600
-DTSTAMP:20261112T234331Z
-UID:14b336758a1d62c5c611@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.5/10 | 91 min\nhttps://www.imdb.com/title/tt39643966/\
- nSinopsis: Mary Oliver: Saved by the Beauty of the World es un documental 
- que recorre la vida y la obra…\n\nVenue: Cine York\n\nMore info: https:/
- /lumiton.ar/evento/mary-oliver-saved-by-the-beauty-of-the-world/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/mary-oliver-saved-by-the-beauty-of-the-world
- /
-X-LUMITON-HASH:832ea4f8fc964423b46c7394328aec41bd97d071
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MI POBRE ANGELITO
