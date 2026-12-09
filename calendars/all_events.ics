@@ -14,22 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:EN EL CURSO DEL TIEMPO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261108T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261108T233000
-DTSTAMP:20261112T234331Z
-UID:6eb1ba6069bc2db4f5a0@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.6/10 | 175 min\nhttps://www.imdb.com/title/tt0073152/\
- nSinopsis: Un reparador de proyectores y un psicólogo atormentado viajan 
- a lo largo de la frontera interior de Alemania. Su…\n\nVenue: Cine York\
- n\nMore info: https://lumiton.ar/evento/en-el-curso-del-tiempo/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/en-el-curso-del-tiempo/
-X-LUMITON-HASH:2faf929333f12bc9af4e589235aece899b82912e
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:TOKYO-GA
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261112T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261112T193700
@@ -140,55 +124,6 @@ LOCATION:Lumiton
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/carnaval-de-antano-2/
 X-LUMITON-HASH:c3b35937bbc761073362f298abfed36bdb6361f7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MI POBRE ANGELITO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261108T163000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261108T181800
-DTSTAMP:20261112T234331Z
-UID:ea8974c2cbea66c0b0df@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.8/10 | 103 min\nhttps://www.imdb.com/title/tt0099785/\
- nSinopsis: Un travieso niño de ocho años debe proteger su casa de unos l
- adrones cuando es accidentalmente olvidado en casa…\n\nVenue: Centro Cul
- tural Munro\n\nMore info: https://lumiton.ar/evento/mi-pobre-angelito/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/mi-pobre-angelito/
-X-LUMITON-HASH:ee7a0febba0aeb15387082f9794be8d9332b7fbb
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TOVE
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261108T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261108T194800
-DTSTAMP:20261112T234331Z
-UID:38f4557c4e4d4a49c9c3@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 6.8/10 | 103 min\nhttps://www.imdb.com/title/tt11007444/
- \nSinopsis: La película está centrada en la vida de Tove Jansson\, mostr
- ando tanto sus relaciones personales como la creación de…\n\nVenue: Cin
- e York\n\nMore info: https://lumiton.ar/evento/tove/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/tove/
-X-LUMITON-HASH:244e4d3bcd1efdcdc87c195c5e478f74edb09299
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MI POBRE ANGELITO 2: PERDIDO EN NUEVA YORK
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261108T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261108T203500
-DTSTAMP:20261112T234331Z
-UID:455e1746f7b7ff0c7b4c@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 6.9/10 | 120 min\nhttps://www.imdb.com/title/tt0104431/\
- nSinopsis: Kevin vuelve a ser separado de su familia cuando accidentalment
- e se embarca en un vuelo con destino a la…\n\nVenue: Centro Cultural Mun
- ro\n\nMore info: https://lumiton.ar/evento/mi-pobre-angelito-2-perdido-en-
- nueva-york/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/mi-pobre-angelito-2-perdido-en-nueva-york/
-X-LUMITON-HASH:9ac15cc860e3c3515910c52d3e7cdf45e4cd3872
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIJO MAYOR

@@ -14,22 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:EN EL CURSO DEL TIEMPO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261108T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261108T233000
-DTSTAMP:20261112T234331Z
-UID:6eb1ba6069bc2db4f5a0@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.6/10 | 175 min\nhttps://www.imdb.com/title/tt0073152/\
- nSinopsis: Un reparador de proyectores y un psicólogo atormentado viajan 
- a lo largo de la frontera interior de Alemania. Su…\n\nVenue: Cine York\
- n\nMore info: https://lumiton.ar/evento/en-el-curso-del-tiempo/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/en-el-curso-del-tiempo/
-X-LUMITON-HASH:2faf929333f12bc9af4e589235aece899b82912e
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:TOKYO-GA
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261112T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261112T193700
@@ -124,22 +108,6 @@ LOCATION:Cine York
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/las-alas-del-deseo/
 X-LUMITON-HASH:b16451b9d485b6a828b9ccd318ee3e0f27b0eced
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TOVE
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261108T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261108T194800
-DTSTAMP:20261112T234331Z
-UID:38f4557c4e4d4a49c9c3@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 6.8/10 | 103 min\nhttps://www.imdb.com/title/tt11007444/
- \nSinopsis: La película está centrada en la vida de Tove Jansson\, mostr
- ando tanto sus relaciones personales como la creación de…\n\nVenue: Cin
- e York\n\nMore info: https://lumiton.ar/evento/tove/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/tove/
-X-LUMITON-HASH:244e4d3bcd1efdcdc87c195c5e478f74edb09299
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:EL JUNCO

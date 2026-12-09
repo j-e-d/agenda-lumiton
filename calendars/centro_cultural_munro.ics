@@ -15,39 +15,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:MI POBRE ANGELITO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261108T163000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261108T181800
-DTSTAMP:20261112T234331Z
-UID:ea8974c2cbea66c0b0df@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.8/10 | 103 min\nhttps://www.imdb.com/title/tt0099785/\
- nSinopsis: Un travieso niño de ocho años debe proteger su casa de unos l
- adrones cuando es accidentalmente olvidado en casa…\n\nVenue: Centro Cul
- tural Munro\n\nMore info: https://lumiton.ar/evento/mi-pobre-angelito/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/mi-pobre-angelito/
-X-LUMITON-HASH:ee7a0febba0aeb15387082f9794be8d9332b7fbb
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MI POBRE ANGELITO 2: PERDIDO EN NUEVA YORK
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261108T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261108T203500
-DTSTAMP:20261112T234331Z
-UID:455e1746f7b7ff0c7b4c@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 6.9/10 | 120 min\nhttps://www.imdb.com/title/tt0104431/\
- nSinopsis: Kevin vuelve a ser separado de su familia cuando accidentalment
- e se embarca en un vuelo con destino a la…\n\nVenue: Centro Cultural Mun
- ro\n\nMore info: https://lumiton.ar/evento/mi-pobre-angelito-2-perdido-en-
- nueva-york/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/mi-pobre-angelito-2-perdido-en-nueva-york/
-X-LUMITON-HASH:9ac15cc860e3c3515910c52d3e7cdf45e4cd3872
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:HIJO MAYOR
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261112T183000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261112T203300
