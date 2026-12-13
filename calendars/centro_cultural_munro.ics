@@ -15,22 +15,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:HIJO MAYOR
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261112T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261112T203300
-DTSTAMP:20261112T234331Z
-UID:3c937bf021d772d1322a@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 6.2/10 | 118 min\nhttps://www.imdb.com/title/tt37538609/
- \nSinopsis: Lila\, una adolescente coreana-argentina aún no ha encontrado
-  su lugar en el mundo. Su padre llega a Latinoamérica 18…\n\nVenue: Cen
- tro Cultural Munro\n\nMore info: https://lumiton.ar/evento/hijo-mayor-2/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/hijo-mayor-2/
-X-LUMITON-HASH:a4f96348712cdb36ba62f8996ca5fbbef1eb6fe9
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ESCUELA DE ROCK
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261115T163000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261115T182400

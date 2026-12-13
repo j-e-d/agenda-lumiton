@@ -14,38 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:TOKYO-GA
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261112T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261112T193700
-DTSTAMP:20261112T234331Z
-UID:555f48255eee2c59e22a@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.3/10 | 92 min\nhttps://www.imdb.com/title/tt0090182/\n
- Sinopsis: Wenders viaja a Tokio en busca del legado de Yasujiro Ozu\, el m
- aestro japonés del cine. Fascinado por su…\n\nVenue: Cine York\n\nMore 
- info: https://lumiton.ar/evento/tokyo-ga/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/tokyo-ga/
-X-LUMITON-HASH:10b8e1af0d7012089fc66649c794eca08f239f73
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LAS ALAS DEL DESEO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261112T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261112T224300
-DTSTAMP:20261112T234331Z
-UID:7855166402b4baab42fc@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.9/10 | 128 min\nhttps://www.imdb.com/title/tt0093191/\
- nSinopsis: Un ángel en Berlín observa la vida humana\, contemplando el s
- ufrimiento y los deseos de las personas. Cuando se…\n\nVenue: Cine York\
- n\nMore info: https://lumiton.ar/evento/las-alas-del-deseo/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/las-alas-del-deseo/
-X-LUMITON-HASH:e85963382d8805d8d34366b75262b8c0c9a59381
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:HASTA EL FIN DEL MUNDO - VERSIÓN DEL DIRECTOR
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261113T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261113T200500
@@ -124,22 +92,6 @@ LOCATION:Lumiton
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/carnaval-de-antano-2/
 X-LUMITON-HASH:c3b35937bbc761073362f298abfed36bdb6361f7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HIJO MAYOR
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261112T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261112T203300
-DTSTAMP:20261112T234331Z
-UID:3c937bf021d772d1322a@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 6.2/10 | 118 min\nhttps://www.imdb.com/title/tt37538609/
- \nSinopsis: Lila\, una adolescente coreana-argentina aún no ha encontrado
-  su lugar en el mundo. Su padre llega a Latinoamérica 18…\n\nVenue: Cen
- tro Cultural Munro\n\nMore info: https://lumiton.ar/evento/hijo-mayor-2/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/hijo-mayor-2/
-X-LUMITON-HASH:a4f96348712cdb36ba62f8996ca5fbbef1eb6fe9
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:EL JUNCO
