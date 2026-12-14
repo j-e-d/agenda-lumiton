@@ -14,22 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:HASTA EL FIN DEL MUNDO - VERSIÓN DEL DIRECTOR
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261113T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261113T200500
-DTSTAMP:20261104T113740Z
-UID:2de4ddab19cb69e8ba42@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:Sinopsis: Sam emprende un viaje alrededor del mundo para regis
- trar imágenes que permitan ver a su madre ciega\, gracias a…\n\nVenue: 
- Cine York\n\nMore info: https://lumiton.ar/evento/hasta-el-fin-del-mundo-v
- ersion-del-director/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/hasta-el-fin-del-mundo-version-del-director/
-X-LUMITON-HASH:f92384adfaf4aca1f3bbf90cd5828c26f15f4959
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:PARIS\, TEXAS
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261115T160000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261115T183000
