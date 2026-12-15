@@ -78,37 +78,6 @@ URL:https://lumiton.ar/evento/carnaval-de-antano-2/
 X-LUMITON-HASH:c3b35937bbc761073362f298abfed36bdb6361f7
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EL JUNCO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261114T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261114T200500
-DTSTAMP:20261104T111653Z
-UID:626f51e049b67582048a@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: En una pequeña localidad polaca a finales de los 50
- \, una mujer madura\, casada con un médico local adicto…\n\nVenue: Cine
-  York\n\nMore info: https://lumiton.ar/evento/el-junco/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/el-junco/
-X-LUMITON-HASH:d31b2b4cd1057638ea1f3f2ccb97fc6221d42c58
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:KATYN
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261114T200000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261114T220600
-DTSTAMP:20261112T234331Z
-UID:75f24f7074da666f78a7@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.0/10 | 121 min\nhttps://www.imdb.com/title/tt0879843/\
- nSinopsis: Katyn investiga el asesinato de miles de oficiales polacos a ma
- nos de la policía secreta soviética durante la Segunda…\n\nVenue: Cine
-  York\n\nMore info: https://lumiton.ar/evento/katyn/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/katyn/
-X-LUMITON-HASH:33371875e8c4c02c318d815972e4837588d8d5d7
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ESCUELA DE ROCK
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261115T163000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261115T182400
@@ -593,21 +562,6 @@ LOCATION:Cine York
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/alien-el-octavo-pasajero-2/
 X-LUMITON-HASH:c75d3c3bf4132ee757ca3df8b35b8623f4b5a949
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LA NOCHE DE LOS MUSEOS
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261114T193000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261114T213500
-DTSTAMP:20261107T030937Z
-UID:e05f952491032f95abcb@lumiton.ar
-SEQUENCE:0
-DESCRIPTION:La Casona de las Estrellas abre sus puertas en La Noche de los
-  Museos. Te invitamos a recorrer un rincón…\n\nVenue: Lumiton\n\nMore i
- nfo: https://lumiton.ar/evento/la-noche-de-los-museos-5/
-LOCATION:Lumiton
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/la-noche-de-los-museos-5/
-X-LUMITON-HASH:be9397cab6e1b376cac23f6f0cc18bba9eac8f27
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:THE CHOSEN
