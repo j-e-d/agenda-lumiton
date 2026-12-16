@@ -14,22 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:PARIS\, TEXAS
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261115T160000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261115T183000
-DTSTAMP:20261112T234331Z
-UID:c8cd4d39c09d0ebdc336@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 8.1/10 | 145 min\nhttps://www.imdb.com/title/tt0087884/\
- nSinopsis: Tras cuatro años desaparecido\, Travis reaparece solo y desori
- entado en el desierto de Texas. El reencuentro con su hermano…\n\nVenue:
-  Cine York\n\nMore info: https://lumiton.ar/evento/paris-texas-3/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/paris-texas-3/
-X-LUMITON-HASH:33a393e9472d65bbf00062d25f68c423cb2afe55
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:TOKYO-GA
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261126T203000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261126T220700
@@ -76,54 +60,6 @@ LOCATION:Lumiton
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/carnaval-de-antano-2/
 X-LUMITON-HASH:c3b35937bbc761073362f298abfed36bdb6361f7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ESCUELA DE ROCK
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261115T163000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261115T182400
-DTSTAMP:20261112T234331Z
-UID:f6c6ee420a3588a662ae@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.2/10 | 109 min\nhttps://www.imdb.com/title/tt0332379/\
- nSinopsis: Tras ser expulsado de un grupo de rock\, Dewey Finn trabaja com
- o profesor substituto en una estricta escuela privada\,…\n\nVenue: Centr
- o Cultural Munro\n\nMore info: https://lumiton.ar/evento/escuela-de-rock-3
- /
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/escuela-de-rock-3/
-X-LUMITON-HASH:4ed07d3471ae4010af7c7027902f2168d4af8ad3
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BARDI EL MURALISTA SECRETO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261115T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261115T203500
-DTSTAMP:20261104T111653Z
-UID:c3cec9c868b26e89c918@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: Rodolfo Julio Bardi creó cerca de 400 murales en Bu
- enos Aires y Vicente López entre las décadas de 1960…\n\nVenue: Cine Y
- ork\n\nMore info: https://lumiton.ar/evento/bardi-el-muralista-secreto/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/bardi-el-muralista-secreto/
-X-LUMITON-HASH:281494097ed9429909cf504aea585bec15f5d689
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:WALESA\, LA ESPERANZA DE UN PUEBLO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261115T200000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261115T221200
-DTSTAMP:20261112T234331Z
-UID:ab6c754320c7a8225a67@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 6.5/10 | 127 min\nhttps://www.imdb.com/title/tt2113820/\
- nSinopsis: Retrato de la vida del ganador del Premio Nobel de la Paz y fun
- dador del movimiento de Solidaridad de…\n\nVenue: Cine York\n\nMore info
- : https://lumiton.ar/evento/walesa-la-esperanza-de-un-pueblo/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/walesa-la-esperanza-de-un-pueblo/
-X-LUMITON-HASH:62d87293726b070c6443edcf7a4414f5496f5b50
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CONVOCATORIA DE CORTOS: PROGRAMA V
@@ -562,21 +498,6 @@ LOCATION:Cine York
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/alien-el-octavo-pasajero-2/
 X-LUMITON-HASH:c75d3c3bf4132ee757ca3df8b35b8623f4b5a949
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:THE CHOSEN
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261115T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261115T203500
-DTSTAMP:20261112T214714Z
-UID:e504117376a868e92368@lumiton.ar
-SEQUENCE:0
-DESCRIPTION:Sinopsis: El primer episodio de la sexta temporada aborda el a
- rresto de Jesús y el doloroso inicio de su camino…\n\nVenue: Centro Cul
- tural Munro\n\nMore info: https://lumiton.ar/evento/the-chosen/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/the-chosen/
-X-LUMITON-HASH:6e0c03e6ed3c7ca3d83d629f8f4191e74043393c
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CEREMONIA DE APERTURA + PROYECCIÓN 'EL DEPENDIENTE'

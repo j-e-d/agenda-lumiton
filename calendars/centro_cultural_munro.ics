@@ -15,23 +15,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:ESCUELA DE ROCK
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261115T163000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261115T182400
-DTSTAMP:20261112T234331Z
-UID:f6c6ee420a3588a662ae@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.2/10 | 109 min\nhttps://www.imdb.com/title/tt0332379/\
- nSinopsis: Tras ser expulsado de un grupo de rock\, Dewey Finn trabaja com
- o profesor substituto en una estricta escuela privada\,…\n\nVenue: Centr
- o Cultural Munro\n\nMore info: https://lumiton.ar/evento/escuela-de-rock-3
- /
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/escuela-de-rock-3/
-X-LUMITON-HASH:4ed07d3471ae4010af7c7027902f2168d4af8ad3
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:OPERACIÓN ROSA ROSA
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261126T183000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261126T202000
@@ -194,21 +177,6 @@ LOCATION:Centro Cultural Munro
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/underground/
 X-LUMITON-HASH:d72851a21638f8b0fbd8d98ceabbca662c7c8d5d
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:THE CHOSEN
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261115T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261115T203500
-DTSTAMP:20261112T214714Z
-UID:e504117376a868e92368@lumiton.ar
-SEQUENCE:0
-DESCRIPTION:Sinopsis: El primer episodio de la sexta temporada aborda el a
- rresto de Jesús y el doloroso inicio de su camino…\n\nVenue: Centro Cul
- tural Munro\n\nMore info: https://lumiton.ar/evento/the-chosen/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/the-chosen/
-X-LUMITON-HASH:6e0c03e6ed3c7ca3d83d629f8f4191e74043393c
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ONE PIECE: LA PELÍCULA
