@@ -34,15 +34,15 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Set up Python
-        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.11'
 
       - name: Install uv
-        uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           # Cache downloaded packages (patchright is ~46 MB), keyed on uv.lock.
           # Unpruned: pruning drops downloaded wheels, leaving an empty cache.
@@ -65,7 +65,7 @@ jobs:
       # still leaves a usable (slightly older) index in place
       - name: Restore IMDb index
         id: imdb-cache
-        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/imdb.sqlite
           key: imdb-index-v1-${{ steps.imdb-key.outputs.period }}
@@ -82,7 +82,7 @@ jobs:
       # Save right away, so a later failing step doesn't discard the build
       - name: Save IMDb index
         if: steps.imdb-build.outcome == 'success'
-        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/imdb.sqlite
           key: imdb-index-v1-${{ steps.imdb-key.outputs.period }}
@@ -94,7 +94,7 @@ jobs:
       - name: Restore IMDb failure marker
         id: imdb-fail-restore
         if: steps.imdb-build.outcome == 'failure'
-        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/imdb-first-failure
           key: imdb-fail-${{ github.run_id }}
@@ -122,7 +122,7 @@ jobs:
       - name: Save IMDb failure marker
         if: steps.imdb-fail-new.outputs.new == 'true' || steps.imdb-fail-clear.outcome == 'success'
         continue-on-error: true
-        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache/imdb-first-failure
           key: imdb-fail-${{ github.run_id }}
@@ -159,7 +159,7 @@ jobs:
       # per uv.lock), which needs a display: xvfb-run provides one
       - name: Restore browser
         id: browser-cache
-        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.cache/ms-playwright
           key: patchright-chromium-${{ hashFiles('uv.lock') }}
@@ -178,7 +178,7 @@ jobs:
       - name: Save browser
         if: steps.browser-check.outputs.found == 'true'
         continue-on-error: true
-        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.cache/ms-playwright
           key: patchright-chromium-${{ hashFiles('uv.lock') }}

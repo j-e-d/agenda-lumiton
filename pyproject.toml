@@ -5,9 +5,9 @@ description = "Scraper para la agenda de proyecciones de Lumiton y generador de 
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "beautifulsoup4==4.12.3",
-    "icalendar==5.0.13",
-    "pytz==2024.1",
+    "beautifulsoup4==4.15.0",
+    "icalendar==7.3.3",
+    "pytz==2026.6",
     "cloudscraper==1.2.71",
     "patchright==1.64.4",
 ]
@@ -15,8 +15,8 @@ dependencies = [
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
-    "ruff>=0.17.5",
-    "ty>=0.0.101",
+    "ruff>=0.17.8",
+    "ty>=1.5.0",
 ]
 
 [tool.pytest.ini_options]
