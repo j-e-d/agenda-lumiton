@@ -500,23 +500,6 @@ URL:https://lumiton.ar/evento/alien-el-octavo-pasajero-2/
 X-LUMITON-HASH:c75d3c3bf4132ee757ca3df8b35b8623f4b5a949
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CEREMONIA DE APERTURA + PROYECCIÓN 'EL DEPENDIENTE'
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261118T193000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261118T213500
-DTSTAMP:20261116T190906Z
-UID:f85d0a75d39932a18665@lumiton.ar
-SEQUENCE:0
-DESCRIPTION:Del 18 al 22 de noviembre\, el Festival Vicente López - Ciuda
- d del Cine nace con una premisa que busca…\n\nVenue: Cine York\n\nMore i
- nfo: https://lumiton.ar/evento/ceremonia-de-apertura-proyeccion-el-dependi
- ente/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/ceremonia-de-apertura-proyeccion-el-dependie
- nte/
-X-LUMITON-HASH:48d3effed10a510e9a85f4186b984fda8ae170d4
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:DRÁCULA
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261129T203000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261129T223500
