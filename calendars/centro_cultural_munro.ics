@@ -97,23 +97,6 @@ URL:https://lumiton.ar/evento/muchacho/
 X-LUMITON-HASH:33f548e86ba83254d5c42f4945045d0422982778
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VOLVER AL FUTURO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261119T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261119T203100
-DTSTAMP:20261112T234331Z
-UID:4944a29bf69c630d7f11@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 8.5/10 | 116 min\nhttps://www.imdb.com/title/tt0088763/
- \nSinopsis: Marty McFly\, un estudiante de secundaria de 17 años\, es env
- iado accidentalmente 30 años al pasado en un DeLorean…\n\nVenue: Centro
-  Cultural Munro\n\nMore info: https://lumiton.ar/evento/volver-al-futuro-5
- /
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/volver-al-futuro-5/
-X-LUMITON-HASH:556988fb9c09038fb6b605f3be00e5c826f61ed4
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:EL PADRINO
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261121T183000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261121T213000

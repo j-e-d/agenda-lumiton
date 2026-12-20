@@ -272,55 +272,6 @@ URL:https://lumiton.ar/evento/muchacho/
 X-LUMITON-HASH:33f548e86ba83254d5c42f4945045d0422982778
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CLEO DE 5 A 7
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261119T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261119T193500
-DTSTAMP:20261112T234331Z
-UID:ac60e7f1674b87dc10c3@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 7.8/10 | 90 min\nhttps://www.imdb.com/title/tt0055852/\n
- Sinopsis: Cleo\, una joven cantante\, espera impaciente los resultados de 
- un examen médico. Tratando de ocupar su tiempo a la…\n\nVenue: Cine Yor
- k\n\nMore info: https://lumiton.ar/evento/cleo-de-5-a-7-7/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/cleo-de-5-a-7-7/
-X-LUMITON-HASH:79eca05ee4fc8e5c9e7eb041e8c8e1db12587063
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VOLVER AL FUTURO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261119T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261119T203100
-DTSTAMP:20261112T234331Z
-UID:4944a29bf69c630d7f11@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 8.5/10 | 116 min\nhttps://www.imdb.com/title/tt0088763/
- \nSinopsis: Marty McFly\, un estudiante de secundaria de 17 años\, es env
- iado accidentalmente 30 años al pasado en un DeLorean…\n\nVenue: Centro
-  Cultural Munro\n\nMore info: https://lumiton.ar/evento/volver-al-futuro-5
- /
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/volver-al-futuro-5/
-X-LUMITON-HASH:556988fb9c09038fb6b605f3be00e5c826f61ed4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LOS ABRAZOS ROTOS
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261119T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261119T224200
-DTSTAMP:20261112T234331Z
-UID:37fb7379c474ea4bb79d@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 7.2/10 | 127 min\nhttps://www.imdb.com/title/tt0913425/
- \nSinopsis: Harry Caine\, un escritor ciego\, intenta sanar las heridas ab
- iertas hace 14 años\, cuando aún era Mateo Blanco dirigiendo…\n\nVenue
- : Cine York\n\nMore info: https://lumiton.ar/evento/los-abrazos-rotos-2/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/los-abrazos-rotos-2/
-X-LUMITON-HASH:dd3249bf0f00749255c6e8cfcf18b56989499206
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ROSAURA A LAS 10
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261120T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261120T194500
