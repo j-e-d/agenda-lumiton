@@ -97,22 +97,6 @@ URL:https://lumiton.ar/evento/muchacho/
 X-LUMITON-HASH:33f548e86ba83254d5c42f4945045d0422982778
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EL PADRINO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261121T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261121T213000
-DTSTAMP:20261112T234331Z
-UID:b120a01159877f5f2954@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 9.2/10 | 175 min\nhttps://www.imdb.com/title/tt0068646/
- \nSinopsis: El envejecido patriarca de una dinastía del crimen organizado
-  en la ciudad de Nueva York de la posguerra transfiere…\n\nVenue: Centro
-  Cultural Munro\n\nMore info: https://lumiton.ar/evento/el-padrino/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/el-padrino/
-X-LUMITON-HASH:263973bf4aca751cfbc0f0546194ac45c8385b33
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:MI VECINO TOTORO
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261122T163000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261122T180100
@@ -144,23 +128,6 @@ LOCATION:Centro Cultural Munro
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/terminator-2-el-juicio-final/
 X-LUMITON-HASH:434a52c3c03b998d76100c187bb893171a23cfe2
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UNDERGROUND
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261120T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261120T212200
-DTSTAMP:20261112T234331Z
-UID:cea17f90ef0e0eb3390c@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 8.0/10 | 167 min\nhttps://www.imdb.com/title/tt0114787/
- \nSinopsis: En Belgrado\, durante los bombardeos de la Segunda Guerra Mund
- ial\, dos amigos —Blacky y Marko— se refugian bajo tierra.…\n\nVenue
- : Centro Cultural Munro\n\nMore info: https://lumiton.ar/evento/undergroun
- d/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/underground/
-X-LUMITON-HASH:d72851a21638f8b0fbd8d98ceabbca662c7c8d5d
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ONE PIECE: LA PELÍCULA

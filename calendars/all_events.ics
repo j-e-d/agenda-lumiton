@@ -46,22 +46,6 @@ URL:https://lumiton.ar/evento/las-alas-del-deseo/
 X-LUMITON-HASH:b16451b9d485b6a828b9ccd318ee3e0f27b0eced
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CARNAVAL DE ANTAÑO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261121T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261121T193100
-DTSTAMP:20261112T234331Z
-UID:65bc792c2b131310fc02@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 6.5/10 | 86 min\nhttps://www.imdb.com/title/tt0032309/\n
- Sabina Olmos interpreta a Margot\, un personaje emblemático\, que la marc
- ó a lo largo de toda su carrera. Buenos Aires…\n\nVenue: Lumiton\n\nMor
- e info: https://lumiton.ar/evento/carnaval-de-antano-2/
-LOCATION:Lumiton
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/carnaval-de-antano-2/
-X-LUMITON-HASH:c3b35937bbc761073362f298abfed36bdb6361f7
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:CONVOCATORIA DE CORTOS: PROGRAMA V
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261125T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261125T200500
@@ -272,72 +256,6 @@ URL:https://lumiton.ar/evento/muchacho/
 X-LUMITON-HASH:33f548e86ba83254d5c42f4945045d0422982778
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ROSAURA A LAS 10
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261120T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261120T194500
-DTSTAMP:20261112T234331Z
-UID:bfde2970f6635198914d@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 7.7/10 | 100 min\nhttps://www.imdb.com/title/tt0121703/
- \nSinopsis: De repente\, un viejo y manso pintor comienza a recibir cartas
-  de amor de Rosaura. Esto intriga a sus…\n\nVenue: Cine York\n\nMore inf
- o: https://lumiton.ar/evento/rosaura-a-las-10/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/rosaura-a-las-10/
-X-LUMITON-HASH:8108094ce5097331619129ddfa1f848cbdb0af9d
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PERDIDOS EN TOKIO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261121T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261121T194700
-DTSTAMP:20261112T234331Z
-UID:0eaffc5e57108ad89f4e@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 7.7/10 | 102 min\nhttps://www.imdb.com/title/tt0335266/
- \nSinopsis: Un actor norteamericano en decadencia acepta una oferta para h
- acer un anuncio de whisky japonés en Tokio\, donde conoce…\n\nVenue: Ci
- ne York\n\nMore info: https://lumiton.ar/evento/perdidos-en-tokio/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/perdidos-en-tokio/
-X-LUMITON-HASH:ca84a6d0c5e9c5d9429c1b2c9898f53c1f5f722b
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:EL PADRINO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261121T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261121T213000
-DTSTAMP:20261112T234331Z
-UID:b120a01159877f5f2954@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 9.2/10 | 175 min\nhttps://www.imdb.com/title/tt0068646/
- \nSinopsis: El envejecido patriarca de una dinastía del crimen organizado
-  en la ciudad de Nueva York de la posguerra transfiere…\n\nVenue: Centro
-  Cultural Munro\n\nMore info: https://lumiton.ar/evento/el-padrino/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/el-padrino/
-X-LUMITON-HASH:263973bf4aca751cfbc0f0546194ac45c8385b33
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ETERNO RESPLANDOR DE UNA MENTE SIN RECUERDOS
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261121T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261121T222300
-DTSTAMP:20261112T234331Z
-UID:ae5844237b9ae5a8e193@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 8.3/10 | 108 min\nhttps://www.imdb.com/title/tt0338013/
- \nSinopsis: Joel recibe un terrible golpe cuando descubre que su novia Cle
- mentine ha hecho que borren de su memoria todos…\n\nVenue: Cine York\n\n
- More info: https://lumiton.ar/evento/eterno-resplandor-de-una-mente-sin-re
- cuerdos/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/eterno-resplandor-de-una-mente-sin-recuerdos
- /
-X-LUMITON-HASH:7e047f6f68e0910c5972e0f643ceef47b11274e2
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:LABERINTO
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261122T160000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261122T174600
@@ -402,39 +320,6 @@ LOCATION:Cine York
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/2001-odisea-en-el-espacio-2/
 X-LUMITON-HASH:7f89c4df663655fbfd42de91d5e8f10668ad6af4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UNDERGROUND
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261120T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261120T212200
-DTSTAMP:20261112T234331Z
-UID:cea17f90ef0e0eb3390c@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 8.0/10 | 167 min\nhttps://www.imdb.com/title/tt0114787/
- \nSinopsis: En Belgrado\, durante los bombardeos de la Segunda Guerra Mund
- ial\, dos amigos —Blacky y Marko— se refugian bajo tierra.…\n\nVenue
- : Centro Cultural Munro\n\nMore info: https://lumiton.ar/evento/undergroun
- d/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/underground/
-X-LUMITON-HASH:d72851a21638f8b0fbd8d98ceabbca662c7c8d5d
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LA CIÉNAGA
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261120T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261120T221800
-DTSTAMP:20261112T234331Z
-UID:3344cbdcf6232ea3d3f4@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 7.0/10 | 103 min\nhttps://www.imdb.com/title/tt0240419/
- \nSinopsis: La Mandrágora es el nombre de la finca donde veranea Mecha\, 
- una cincuentona madre de cuatro hijos casada con…\n\nVenue: Cine York\n
- \nMore info: https://lumiton.ar/evento/la-cienaga-4/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/la-cienaga-4/
-X-LUMITON-HASH:4f4bffaa12d0c998a7c3f65de9189b9af28906ac
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ALIEN\, EL OCTAVO PASAJERO

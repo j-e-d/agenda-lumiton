@@ -14,22 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:CARNAVAL DE ANTAÑO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261121T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261121T193100
-DTSTAMP:20261112T234331Z
-UID:65bc792c2b131310fc02@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 6.5/10 | 86 min\nhttps://www.imdb.com/title/tt0032309/\n
- Sabina Olmos interpreta a Margot\, un personaje emblemático\, que la marc
- ó a lo largo de toda su carrera. Buenos Aires…\n\nVenue: Lumiton\n\nMor
- e info: https://lumiton.ar/evento/carnaval-de-antano-2/
-LOCATION:Lumiton
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/carnaval-de-antano-2/
-X-LUMITON-HASH:c3b35937bbc761073362f298abfed36bdb6361f7
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:LO QUEER EN EL CINE DE ORO ARGENTINO
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261125T190000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261125T210500
