@@ -33,6 +33,27 @@ def is_challenge_page(html: str) -> bool:
     return any(marker in html for marker in CHALLENGE_MARKERS)
 
 
+# Heading of the upcoming-events list. Lumiton shows it even when the agenda is
+# empty (e.g. over the summer break), so it tells an empty agenda from a redesign.
+UPCOMING_HEADING = "PRÓXIMOS EVENTOS"
+
+
+def event_items(soup: BeautifulSoup) -> list:
+    return soup.find_all("article") or soup.find_all("div", class_=re.compile(r"event|film|agenda|post"))
+
+
+def is_empty_agenda(html: str) -> bool:
+    """The usual agenda page with no event <article> at all
+
+    Articles that exist but don't parse are a layout change, not an empty
+    agenda. Only <article> counts: the fallback div pattern also matches the
+    page's always-present "agenda-slider".
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    has_heading = any(h.get_text(strip=True).upper() == UPCOMING_HEADING for h in soup.find_all("h2"))
+    return has_heading and not soup.find("article")
+
+
 class LumitonScraper:
     """Scrapes film events from Lumiton's agenda page"""
 
@@ -41,6 +62,7 @@ class LumitonScraper:
 
     def __init__(self, session=None, imdb: IMDbDataset | None = None):
         self.events = []
+        self.empty_agenda = False
         # Venue texts not in venues.py (of events kept), for the workflow to report
         self.unknown_venues: set[str] = set()
         # Events seen but skipped (unparseable); while any, _merge doesn't
@@ -95,9 +117,7 @@ class LumitonScraper:
         soup = BeautifulSoup(html, "html.parser")
         events = []
 
-        event_items = soup.find_all("article") or soup.find_all("div", class_=re.compile(r"event|film|agenda|post"))
-
-        for item in event_items:
+        for item in event_items(soup):
             try:
                 event = self._extract_event_data(item)
                 if event:
@@ -224,7 +244,10 @@ class LumitonScraper:
         self.events = self.parse_events(html)
 
         print(f"Found {len(self.events)} events")
-        if not self.events:
+        if not self.events and is_empty_agenda(html):
+            print("Warning: the agenda lists no upcoming events")
+            self.empty_agenda = True
+        elif not self.events:
             # Not a challenge page (fetch_page checks), so most likely a
             # redesign: fail the run instead of publishing stale calendars
             raise RuntimeError(f"No events parsed from {self.BASE_URL}; the page layout may have changed")
@@ -406,7 +429,8 @@ class LumitonScraper:
         output_dir = Path(output_dir)
         output_dir.mkdir(parents=True, exist_ok=True)
 
-        if not self.events:
+        # A confirmed empty agenda still saves, so stale upcoming showings are dropped
+        if not self.events and not self.empty_agenda:
             print("No events to save")
             return
 
@@ -414,7 +438,13 @@ class LumitonScraper:
 
         combined_file = output_dir / "all_events.csv"
         existing_rows = self._load_existing_csv(combined_file)
-        merged_events = self._merge(existing_rows, self.events)
+        if self.empty_agenda:
+            # _merge keeps groups the scrape didn't list; an empty agenda lists
+            # nothing, so drop every upcoming showing and keep the past ones
+            upcoming = {id(r) for r in self._upcoming(existing_rows, datetime.now(self.TIMEZONE))}
+            merged_events = [r for r in existing_rows if id(r) not in upcoming]
+        else:
+            merged_events = self._merge(existing_rows, self.events)
 
         self._write_csv(combined_file, merged_events, fieldnames)
         print(f"Saved combined events to {combined_file} (total: {len(merged_events)}, scraped: {len(self.events)})")

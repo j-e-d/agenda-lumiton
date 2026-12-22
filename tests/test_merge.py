@@ -138,3 +138,16 @@ def test_carry_over_prefers_row_with_imdb_id(scraper):
     old = [row(day=-40, rating="6.5"), row(day=-30, rating="6.5", imdb_id="tt123")]
     merged = merge(scraper, old, [row(day=10)])
     assert merged[-1]["imdb_id"] == "tt123"
+
+
+def test_empty_agenda_drops_upcoming_rows_and_keeps_past_ones(scraper, tmp_path):
+    past, upcoming = row("OLD", day=-5), row("NEXT", day=5)
+    fields = list(past)
+    with open(tmp_path / "all_events.csv", "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows([past, upcoming])
+    scraper.events, scraper.empty_agenda = [], True
+    scraper.save_to_csv(tmp_path)
+    with open(tmp_path / "all_events.csv", encoding="utf-8") as f:
+        assert [r["title"] for r in csv.DictReader(f)] == ["OLD"]

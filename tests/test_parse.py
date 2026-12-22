@@ -48,6 +48,27 @@ def test_page_without_events_fails_at_once(scraper):
     assert len(scraper.sessions) == 1
 
 
+def test_empty_agenda_is_not_a_failure(scraper):
+    # Lumiton keeps the heading but lists nothing between seasons
+    scraper.fetch_page = lambda: (
+        '<html><body><section><h2 class="my-8">PRÓXIMOS EVENTOS</h2>'
+        '<div id="location"><button>TODO</button></div></section>'
+        '<div class="agenda-slider swiper"></div></body></html>'
+    )
+    assert scraper.scrape() == []
+    assert scraper.empty_agenda
+
+
+def test_unparseable_events_under_the_heading_still_fail(scraper):
+    # Event containers that no longer parse are a layout change, not an empty agenda
+    scraper.fetch_page = lambda: (
+        "<html><body><h2>PRÓXIMOS EVENTOS</h2>"
+        '<article><h3>FILM</h3><span class="font-bold">Cine York</span></article></body></html>'
+    )
+    with pytest.raises(RuntimeError, match="No events parsed"):
+        scraper.scrape()
+
+
 def fetches(*results):
     """fetch_page stub returning or raising each result in turn"""
     pending = iter(results)
