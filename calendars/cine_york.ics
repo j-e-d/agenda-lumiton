@@ -158,55 +158,6 @@ URL:https://lumiton.ar/evento/la-vida-es-bella/
 X-LUMITON-HASH:66a504506c3bcdf9dbb1c105431865dc3e1f1e55
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:LABERINTO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261122T160000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261122T174600
-DTSTAMP:20261112T234331Z
-UID:4805da96f2f57f854455@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 7.3/10 | 101 min\nhttps://www.imdb.com/title/tt0091369/
- \nSinopsis: Sarah se queda encargada de cuidar a su medio hermano Toby. El
-  pequeño no deja de llorar y Sarah…\n\nVenue: Cine York\n\nMore info: h
- ttps://lumiton.ar/evento/laberinto-2-2/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/laberinto-2-2/
-X-LUMITON-HASH:724905ec83e86f98d4f8174b8dc24c8747aa6445
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:2001: ODISEA EN EL ESPACIO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261122T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261122T230400
-DTSTAMP:20261112T234331Z
-UID:f6fcb114f8ecc42e707b@lumiton.ar
-SEQUENCE:2
-DESCRIPTION:IMDb: 8.3/10 | 149 min\nhttps://www.imdb.com/title/tt0062622/
- \nSinopsis: Tras su descubrimiento en África hace varias generaciones\, l
- os misteriosos monolitos conducen a la humanidad a un impresionante viaje
- …\n\nVenue: Cine York\n\nMore info: https://lumiton.ar/evento/2001-odise
- a-en-el-espacio-2/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/2001-odisea-en-el-espacio-2/
-X-LUMITON-HASH:7f89c4df663655fbfd42de91d5e8f10668ad6af4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ALIEN\, EL OCTAVO PASAJERO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261122T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261122T200200
-DTSTAMP:20261112T234331Z
-UID:881fc3348eb76b8d1dae@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 8.4/10 | 117 min\nhttps://www.imdb.com/title/tt0078748/
- \nSinopsis: De regreso a la Tierra\, la nave de carga Nostromo despierta a
-  sus siete tripulantes. El ordenador central\, MADRE\,…\n\nVenue: Cine Y
- ork\n\nMore info: https://lumiton.ar/evento/alien-el-octavo-pasajero-2/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/alien-el-octavo-pasajero-2/
-X-LUMITON-HASH:c75d3c3bf4132ee757ca3df8b35b8623f4b5a949
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:DRÁCULA
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261129T203000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261129T223500

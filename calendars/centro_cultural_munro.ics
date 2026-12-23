@@ -97,39 +97,6 @@ URL:https://lumiton.ar/evento/muchacho/
 X-LUMITON-HASH:33f548e86ba83254d5c42f4945045d0422982778
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:MI VECINO TOTORO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261122T163000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261122T180100
-DTSTAMP:20261112T234331Z
-UID:d1f760b4fa30218813da@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 8.1/10 | 86 min\nhttps://www.imdb.com/title/tt0096283/\n
- Sinopsis: Una familia japonesa se traslada al campo\, en los años 50. El 
- padre es un profesor universitario que aviva…\n\nVenue: Centro Cultural 
- Munro\n\nMore info: https://lumiton.ar/evento/mi-vecino-totoro-3/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/mi-vecino-totoro-3/
-X-LUMITON-HASH:cc3723470f9a64b714edfb4e39ff654f9498e86c
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TERMINATOR 2: EL JUICIO FINAL
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261122T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261122T205200
-DTSTAMP:20261112T234331Z
-UID:8d8b23cb9fe1fff1e075@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:IMDb: 8.6/10 | 137 min\nhttps://www.imdb.com/title/tt0103064/
- \nSinopsis: Diez años después de los acontecimientos de la película ori
- ginal\, el androide T-800 es reprogramado y enviado al pasado…\n\nVenue:
-  Centro Cultural Munro\n\nMore info: https://lumiton.ar/evento/terminator-
- 2-el-juicio-final/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/terminator-2-el-juicio-final/
-X-LUMITON-HASH:434a52c3c03b998d76100c187bb893171a23cfe2
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ONE PIECE: LA PELÍCULA
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261203T183000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261203T192600
