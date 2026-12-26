@@ -46,54 +46,6 @@ URL:https://lumiton.ar/evento/las-alas-del-deseo/
 X-LUMITON-HASH:b16451b9d485b6a828b9ccd318ee3e0f27b0eced
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CONVOCATORIA DE CORTOS: PROGRAMA V
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261125T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261125T200500
-DTSTAMP:20261104T111653Z
-UID:fbedb1dd56ed70de6963@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Una nueva jornada dedicada exclusivamente a los cortometrajes 
- seleccionados en la Convocatoria Miradas Argentina 2026. La falta (Dir. Ca
- rmela Sandberg…\n\nVenue: Cine York\n\nMore info: https://lumiton.ar/eve
- nto/convocatoria-de-cortos-programa-v/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/convocatoria-de-cortos-programa-v/
-X-LUMITON-HASH:828044633ae6fe2b77c3510cb30dfe0db767fcc7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LO QUEER EN EL CINE DE ORO ARGENTINO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261125T190000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261125T210500
-DTSTAMP:20261104T111653Z
-UID:bfd8e2580d87f1b043f5@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Desde los inicios del cine sonoro nacional\, las diversidades 
- sexuales aparecieron en la pantalla\, muchas veces escondidas detrás de p
- ersonajes…\n\nVenue: Lumiton\n\nMore info: https://lumiton.ar/evento/lo-
- queer-en-el-cine-de-oro-argentino/
-LOCATION:Lumiton
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/lo-queer-en-el-cine-de-oro-argentino/
-X-LUMITON-HASH:feab0530e6725591c404d05b82269bd4ceec1297
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VLADIMIR EN BUENOS AIRES EN 35 MM
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261125T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261125T223500
-DTSTAMP:20261104T111653Z
-UID:564f93c0b9d38d4f3b4f@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: Tras la caída de la URSS\, un inmigrante ruso inten
- ta reconstruir su vida en la caótica Buenos Aires de…\n\nVenue: Cine Yo
- rk\n\nMore info: https://lumiton.ar/evento/vladimir-en-buenos-aires-en-35-
- mm/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/vladimir-en-buenos-aires-en-35-mm/
-X-LUMITON-HASH:0d7d928971ab23aa05d21f032f9b6b3f8e205945
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:CONVOCATORIA DE CORTOS: PROGRAMA VI
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261126T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261126T200500
