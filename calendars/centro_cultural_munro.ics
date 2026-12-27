@@ -15,23 +15,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:OPERACIÓN ROSA ROSA
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261126T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261126T202000
-DTSTAMP:20261112T234331Z
-UID:846f85b238afe9dac23a@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 6.3/10 | 105 min\nhttps://www.imdb.com/title/tt0188979/
- \nSinopsis: Sandro es requerido por los servicios secretos de su país par
- a desbaratar los planes de la organización criminal "Medusa".…\n\nVenue
- : Centro Cultural Munro\n\nMore info: https://lumiton.ar/evento/operacion-
- rosa-rosa/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/operacion-rosa-rosa/
-X-LUMITON-HASH:f79a14082a5ba2841019e225184e4107eb97dce6
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:HELLBENDER
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261127T193000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261127T205800

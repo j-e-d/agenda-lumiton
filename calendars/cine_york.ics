@@ -14,22 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:TOKYO-GA
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261126T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261126T220700
-DTSTAMP:20261112T234331Z
-UID:e134be2a8f3991fb6b04@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.3/10 | 92 min\nhttps://www.imdb.com/title/tt0090182/\n
- Sinopsis: Wenders viaja a Tokio en busca del legado de Yasujiro Ozu\, el m
- aestro japonés del cine. Fascinado por su…\n\nVenue: Cine York\n\nMore 
- info: https://lumiton.ar/evento/tokyo-ga/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/tokyo-ga/
-X-LUMITON-HASH:c41f963b0346db843821b7b775ac7ddfd937a424
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:LAS ALAS DEL DESEO
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261128T203000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261128T224300
@@ -44,22 +28,6 @@ LOCATION:Cine York
 STATUS:CONFIRMED
 URL:https://lumiton.ar/evento/las-alas-del-deseo/
 X-LUMITON-HASH:b16451b9d485b6a828b9ccd318ee3e0f27b0eced
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CONVOCATORIA DE CORTOS: PROGRAMA VI
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261126T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261126T200500
-DTSTAMP:20261104T111653Z
-UID:52caafc3f235c765e9ed@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Una nueva jornada dedicada exclusivamente a los cortometrajes 
- seleccionados en la Convocatoria Miradas Argentina 2026.El Borde de las Co
- sas (Dir.…\n\nVenue: Cine York\n\nMore info: https://lumiton.ar/evento/c
- onvocatoria-de-cortos-programa-vi/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/convocatoria-de-cortos-programa-vi/
-X-LUMITON-HASH:03d516cd6c7b5780d26ed5fe7af39ce6f9019f93
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:LA IMAGEN SANTA
