@@ -15,22 +15,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:HELLBENDER
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261127T193000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261127T205800
-DTSTAMP:20261112T234331Z
-UID:d8fa1845beff5763e18a@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 5.8/10 | 83 min\nhttps://www.imdb.com/title/tt14905650/
- \nSinopsis: Víctima de una extraña enfermedad\, una joven inocente vive 
- en el medio del bosque con su madre\, lejos de…\n\nVenue: Centro Cultura
- l Munro\n\nMore info: https://lumiton.ar/evento/hellbender/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/hellbender/
-X-LUMITON-HASH:6d85b243f5d8006d064d7fc39e008b211c7323c0
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:COYOTE VS. ACME
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261129T163000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261129T181800

@@ -30,53 +30,6 @@ URL:https://lumiton.ar/evento/las-alas-del-deseo/
 X-LUMITON-HASH:b16451b9d485b6a828b9ccd318ee3e0f27b0eced
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:LA IMAGEN SANTA
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261127T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261127T200500
-DTSTAMP:20261104T111653Z
-UID:153f805d4023e4ece729@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: Silvio Fabrykant\, autor de icónicos retratos de la
-  cultura popular argentina intenta escapar de la sombra de su imagen…\n
- \nVenue: Cine York\n\nMore info: https://lumiton.ar/evento/la-imagen-santa
- /
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/la-imagen-santa/
-X-LUMITON-HASH:17a2b56af95d3ef402070fb9561ac0d37668dac4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HELLBENDER
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261127T193000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261127T205800
-DTSTAMP:20261112T234331Z
-UID:d8fa1845beff5763e18a@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 5.8/10 | 83 min\nhttps://www.imdb.com/title/tt14905650/
- \nSinopsis: Víctima de una extraña enfermedad\, una joven inocente vive 
- en el medio del bosque con su madre\, lejos de…\n\nVenue: Centro Cultura
- l Munro\n\nMore info: https://lumiton.ar/evento/hellbender/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/hellbender/
-X-LUMITON-HASH:6d85b243f5d8006d064d7fc39e008b211c7323c0
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:OLIVIA
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261127T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261127T223500
-DTSTAMP:20261104T113740Z
-UID:145f84a46d1a9d306d16@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:Sinopsis: Sola en las montañas: Olivia\, su padre y su hogar.
-  Al pie de las colinas\, un matadero\, donde trabaja…\n\nVenue: Cine Yor
- k\n\nMore info: https://lumiton.ar/evento/olivia/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/olivia/
-X-LUMITON-HASH:4f166a1030e3aefcfc11b1fc82871ff4769afe8b
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ALGO HA CAMBIADO: UN VIAJE QUIJOTESCO AL PAPPO'S BLUES
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261128T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261128T200500
