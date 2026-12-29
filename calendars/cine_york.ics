@@ -14,39 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:LAS ALAS DEL DESEO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261128T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261128T224300
-DTSTAMP:20261112T234331Z
-UID:3fcec9c9091b3971cec7@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.9/10 | 128 min\nhttps://www.imdb.com/title/tt0093191/
- \nSinopsis: Un ángel en Berlín observa la vida humana\, contemplando el 
- sufrimiento y los deseos de las personas. Cuando se…\n\nVenue: Cine York
- \n\nMore info: https://lumiton.ar/evento/las-alas-del-deseo/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/las-alas-del-deseo/
-X-LUMITON-HASH:b16451b9d485b6a828b9ccd318ee3e0f27b0eced
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ALGO HA CAMBIADO: UN VIAJE QUIJOTESCO AL PAPPO'S BLUES
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261128T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261128T200500
-DTSTAMP:20261104T111653Z
-UID:354629eb49fd6681ea0e@lumiton.ar
-SEQUENCE:1
-DESCRIPTION:Sinopsis: Documental que rastrea los orígenes del blues en es
- pañol\, mientras rinde un homenaje a Deacon Jones y celebra su…\n\nVenu
- e: Cine York\n\nMore info: https://lumiton.ar/evento/algo-ha-cambiado-un-v
- iaje-quijotesco-al-pappos-blues/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/algo-ha-cambiado-un-viaje-quijotesco-al-papp
- os-blues/
-X-LUMITON-HASH:3afc1454562e4344f007d37e56cf72f4b0f3e6b6
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:LA VIDA ES BELLA
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261129T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261129T200100
