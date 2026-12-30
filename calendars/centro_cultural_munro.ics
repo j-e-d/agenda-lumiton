@@ -15,39 +15,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:COYOTE VS. ACME
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261129T163000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261129T181800
-DTSTAMP:20261112T234331Z
-UID:103c44601aab0d7499e2@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 7.3/10 | 103 min\nhttps://www.imdb.com/title/tt1756855/
- \nSinopsis: Después de décadas fallando en atrapar al Correcaminos\, el 
- Coyote decide hacer lo impensado: demandar a ACME\, la compañía…\n\nVe
- nue: Centro Cultural Munro\n\nMore info: https://lumiton.ar/evento/coyote-
- vs-acme/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/coyote-vs-acme/
-X-LUMITON-HASH:b286ff5293891bf81ff6cec8a0936ec2cbfc7a1d
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SUBÍ QUE TE LLEVO
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261129T183000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261129T201500
-DTSTAMP:20261112T234331Z
-UID:cef85f76eefb7a014ff5@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 5.7/10 | 100 min\nhttps://www.imdb.com/title/tt0190807/
- \nSinopsis: Un famoso cantante musical se enamora de una chica que vive co
- n su anticuado tío. Para disimular y poder…\n\nVenue: Centro Cultural M
- unro\n\nMore info: https://lumiton.ar/evento/subi-que-te-llevo/
-LOCATION:Centro Cultural Munro
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/subi-que-te-llevo/
-X-LUMITON-HASH:44e4f1b9079e567fc1636973d1c7d8a901569795
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:MUCHACHO
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261206T183000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261206T201500

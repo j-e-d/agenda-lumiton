@@ -14,37 +14,6 @@ TZOFFSETTO:-0300
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:LA VIDA ES BELLA
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261129T180000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261129T200100
-DTSTAMP:20261112T234331Z
-UID:7a8894af4791b20b917e@lumiton.ar
-SEQUENCE:3
-DESCRIPTION:IMDb: 8.6/10 | 116 min\nhttps://www.imdb.com/title/tt0118799/
- \nSinopsis: Cuando un camarero judío y su hijo se convierten en víctimas
-  del Holocausto\, utiliza una mezcla perfecta de voluntad\,…\n\nVenue: C
- ine York\n\nMore info: https://lumiton.ar/evento/la-vida-es-bella/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/la-vida-es-bella/
-X-LUMITON-HASH:66a504506c3bcdf9dbb1c105431865dc3e1f1e55
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DRÁCULA
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261129T203000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261129T223500
-DTSTAMP:20261116T190906Z
-UID:ee85a997d187a0d154c3@lumiton.ar
-SEQUENCE:0
-DESCRIPTION:SinopsisEl conde Drácula llega a Londres y comienza a seducir
-  y atacar a jóvenes mujeres. El profesor Van Helsing intentará…\n\nVen
- ue: Cine York\n\nMore info: https://lumiton.ar/evento/dracula-2-2/
-LOCATION:Cine York
-STATUS:CONFIRMED
-URL:https://lumiton.ar/evento/dracula-2-2/
-X-LUMITON-HASH:849e71dbdaebb3b22ed31d505d3658a7e5eb75fa
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:HACER UN LIBRO
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261203T180000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261203T200500
